@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aurgus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Computes US GAAP accounting figures from the numbers you give and shows the steps and the paragraph: lessee lease liability and right-of-use schedule (ASC 842), transaction-price allocation (ASC 606), commission amortization (ASC 340-40), and co-op or MDF payment splits (ASC 606-10-32-26). States how rebates, chargebacks, billbacks and vendor rebates are treated (ASC 606, ASC 705-20). No account or sign-in.",
   "author": {
     "name": "Aurgus",

@@ -1,6 +1,6 @@
 ---
 name: revenue-price-allocation
-description: Allocate a contract's transaction price across its performance obligations by relative standalone selling price under ASC 606. Use when someone gives a total contract price and a standalone price for each item (licence, implementation, support, hardware, subscription) and wants the amount of revenue allocated to each. Not for deciding whether items are distinct or for estimating a standalone price.
+description: Allocate a contract's transaction price across its performance obligations by relative standalone selling price under ASC 606, computed by Aurgus's hosted service. Use when the user asks Aurgus to allocate a total contract price across items with standalone prices (licence, implementation, support, hardware, subscription). Not for deciding whether items are distinct or for estimating a standalone price.
 ---
 
 # Transaction-price allocation (ASC 606)
@@ -10,6 +10,10 @@ description: Allocate a contract's transaction price across its performance obli
 - The total transaction price.
 - Each performance obligation and its standalone selling price. If a standalone price is not known, say that the allocation cannot be run until the person supplies one; do not estimate it.
 - Whether the person has concluded that each item is distinct. The tool allocates on that assumption and says so.
+
+## What leaves the computer
+
+Aurgus is a hosted service, run by the author of this plugin. It does not run on the user's computer. The call below sends the figures and the question to `mcp.aurgus.com`. Tell the user this before the first call in a conversation. Send only what this calculation needs: no names, account numbers or files.
 
 ## Run it
 

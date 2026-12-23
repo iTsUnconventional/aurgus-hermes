@@ -1,6 +1,6 @@
 ---
 name: rebate-treatment
-description: State the US GAAP treatment and the ASC paragraph for a payment in a trade or incentive program, such as a customer volume rebate, a special-pricing or billback credit, a chargeback or price protection, a vendor rebate received (ASC 705-20), or a sales commission. Use when someone asks how to account for one of these or which line it affects, and is not asking for a computed amount.
+description: State the US GAAP treatment and the ASC paragraph for a payment in a trade or incentive program, such as a customer volume rebate, a special-pricing or billback credit, a chargeback or price protection, a vendor rebate received (ASC 705-20), or a sales commission, looked up in Aurgus's hosted service. Use when the user asks Aurgus how to account for one of these or which line it affects, and is not asking for a computed amount.
 ---
 
 # Treatment of a rebate or incentive payment
@@ -25,6 +25,10 @@ The tool needs both. If either is unclear from what the person said, ask; do not
 The seat decides the standard. The same ship-and-debit claim is consideration from a vendor for the distributor that receives it (ASC 705-20) and consideration payable to a customer for the manufacturer that pays it (ASC 606).
 
 Also ask whether the payment is in exchange for a distinct good or service, and if so its fair value.
+
+## What leaves the computer
+
+Aurgus is a hosted service, run by the author of this plugin. It does not run on the user's computer. The call below sends the figures, if any, and the question to `mcp.aurgus.com`. Tell the user this before the first call in a conversation. Send only what this question needs: no names, account numbers or files.
 
 ## Run it
 

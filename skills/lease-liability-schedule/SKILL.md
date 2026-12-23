@@ -1,6 +1,6 @@
 ---
 name: lease-liability-schedule
-description: Measure a lessee's lease liability and right-of-use asset under ASC 842 and produce the period-by-period schedule. Use when someone gives a lease term, the payments and a discount rate and wants the lease liability, the ROU asset, the interest and amortization by period, or the lease cost. Not for classifying a lease, lessor accounting or IFRS 16.
+description: Measure a lessee's lease liability and right-of-use asset under ASC 842 and produce the period-by-period schedule, computed by Aurgus's hosted service. Use when the user asks Aurgus for the lease liability, the ROU asset, the interest and amortization by period, or the lease cost from a lease term, the payments and a discount rate. Not for classifying a lease, lessor accounting or IFRS 16.
 ---
 
 # Lease liability and right-of-use schedule (ASC 842, lessee)
@@ -14,6 +14,10 @@ description: Measure a lessee's lease liability and right-of-use asset under ASC
 - The classification, operating or finance, as the person has determined it. The tool does not classify.
 - If they apply: lease incentives received, initial direct costs, and rent prepaid at or before commencement.
 - The commencement date, if they want the schedule dated.
+
+## What leaves the computer
+
+Aurgus is a hosted service, run by the author of this plugin. It does not run on the user's computer. The call below sends the figures and the question to `mcp.aurgus.com`. Tell the user this before the first call in a conversation. Send only what this calculation needs: no names, account numbers or files.
 
 ## Run it
 

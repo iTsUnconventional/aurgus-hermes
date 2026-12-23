@@ -1,6 +1,6 @@
 ---
 name: commission-cost-amortization
-description: Capitalize and amortize a sales commission or other incremental cost to obtain a contract under ASC 340-40. Use when someone asks how much commission expense to recognize each month, what the capitalized contract-cost asset is at a given month, or whether the one-year practical expedient lets them expense it. Not for payroll, bonuses unrelated to a contract, or share-based payment.
+description: Capitalize and amortize a sales commission or other incremental cost to obtain a contract under ASC 340-40, computed by Aurgus's hosted service. Use when the user asks Aurgus how much commission expense to recognize each month, what the capitalized contract-cost asset is at a given month, or whether the one-year practical expedient lets them expense it. Not for payroll, bonuses unrelated to a contract, or share-based payment.
 ---
 
 # Cost to obtain a contract (ASC 340-40)
@@ -13,6 +13,10 @@ description: Capitalize and amortize a sales commission or other incremental cos
 - Whether the cost is expected to be recovered.
 - Whether the entity elects the practical expedient to expense costs when the benefit period is one year or less.
 - Any amortization already recognized in prior periods.
+
+## What leaves the computer
+
+Aurgus is a hosted service, run by the author of this plugin. It does not run on the user's computer. The call below sends the figures and the question to `mcp.aurgus.com`. Tell the user this before the first call in a conversation. Send only what this calculation needs: no names, account numbers or files.
 
 ## Run it
 

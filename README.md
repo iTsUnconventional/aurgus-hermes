@@ -11,7 +11,7 @@ hermes plugins install aurgus
 hermes plugins enable aurgus
 ```
 
-Then start a new session and ask one of the questions below.
+Then start a new session and ask one of the questions below. Name Aurgus in the question, for example "Ask Aurgus for the lease liability on a 36-month lease at $3,000 a month, paid in arrears, at 6%." The skills are written for questions that name Aurgus, not for general accounting questions.
 
 ## What you can ask
 
@@ -49,6 +49,8 @@ mcp_servers:
 ## What it sends, and where
 
 Each tool call sends the numbers and the question for that one calculation to `mcp.aurgus.com`, run by MyDeals Group LLC, which operates Aurgus. Aurgus computes the answer and returns it. It does not store the inputs or the result. It records that a tool was used: which tool, the date, and a session identifier if the assistant supplies one. The full statement is at https://aurgus.com/privacy/.
+
+Each skill says this before its call step and tells the assistant to say it to you before the first call.
 
 The answer is returned to Hermes, so it also reaches the model provider you use. The list of tools is served by the remote server and can change without a new version of this package.
 
